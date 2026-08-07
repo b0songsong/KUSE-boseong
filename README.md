@@ -1,1 +1,3 @@
-"# KUSE-boseong" 
+# KUSE-boseong
+
+## git 스터디를 위한 공간입니다.
